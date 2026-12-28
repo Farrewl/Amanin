@@ -1,0 +1,14 @@
+services:
+  backend:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      # Mount source code supaya perubahan kode langsung kepakai tanpa
+      # rebuild image (--reload di command bawah yang mendeteksinya).
+      - ./app:/app/app
+      - ./smoke_test.py:/app/smoke_test.py
+    environment:
+      - CORS_ORIGINS=*
+      - ENABLE_WHOIS_LOOKUP=false
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload

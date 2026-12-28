@@ -1,0 +1,17 @@
+{
+  "appId": "com.cyberdetective.hub",
+  "appName": "Cyber Detective Hub",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1800,
+      "backgroundColor": "#f4ecd8",
+      "androidSplashResourceName": "splash",
+      "showSpinner": false
+    }
+  }
+}

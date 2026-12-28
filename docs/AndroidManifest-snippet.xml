@@ -1,0 +1,23 @@
+<!--
+  AndroidManifest-snippet.xml
+  ----------------------------
+  Bukan file utuh — ini cuma potongan yang perlu kamu tambahkan ke
+  android/app/src/main/AndroidManifest.xml (dibuat otomatis oleh
+  `npx cap add android`) setelah menambahkan network_security_config.xml.
+
+  Tambahkan atribut android:networkSecurityConfig ke tag <application>
+  yang sudah ada — JANGAN buat tag <application> baru/duplikat.
+-->
+
+<application
+    android:networkSecurityConfig="@xml/network_security_config"
+    android:allowBackup="true"
+    android:icon="@mipmap/ic_launcher"
+    android:label="@string/app_name"
+    android:roundIcon="@mipmap/ic_launcher_round"
+    android:supportsRtl="true"
+    android:theme="@style/AppTheme">
+
+    <!-- ... isi <application> bawaan Capacitor tetap di sini, tidak diubah ... -->
+
+</application>
